@@ -1,4 +1,4 @@
-/* MoneyMitra v1.1.0 */
+/* MoneyMitra v1.2.0 */
 const WA='919999999999'; // TODO: replace with the client's WhatsApp number (country code + number, no +)
 const $=(s,r=document)=>r.querySelector(s);
 const nav=$('nav ul');$('.burger').onclick=()=>{nav.classList.toggle('open')};
@@ -13,7 +13,7 @@ open(`https://wa.me/${WA}?text=${t}`,'_blank','noopener')};
 const c=$('#sip');if(c){const u=()=>{const a=+$('#a').value||0,y=+$('#y').value||1,r=+$('#r').value/1200,n=y*12;
 const v=r?a*((Math.pow(1+r,n)-1)/r)*(1+r):a*n;$('#o').textContent='₹ '+Math.round(v).toLocaleString('en-IN');
 $('#iv').textContent='Invested: ₹ '+(a*n).toLocaleString('en-IN')};c.oninput=u;u()}
-/* v1.1.0 effects */
+/* v1.2.0 effects */
 const fine=matchMedia('(hover:hover) and (pointer:fine)').matches,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const bar=$('.bar'),hb=$('.hero-bg');
 addEventListener('scroll',()=>{const h=document.documentElement;bar.style.transform=`scaleX(${scrollY/Math.max(1,h.scrollHeight-innerHeight)})`;
